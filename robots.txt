@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://people10.entoryx.bond/sitemap.xml
